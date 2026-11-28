@@ -1,0 +1,15 @@
+# Object files
+*.o
+
+# Compiled libraries
+*.a
+*.so
+*.dll
+
+# Executable files
+*.exe
+*.out
+
+# Debug files
+*.dSYM/
+*.DS_Store
